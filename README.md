@@ -8,6 +8,8 @@ Calle de los Olivos 9, Benidorm · +34 666 28 11 28
 | Carpeta | Qué es |
 |---|---|
 | `admin/index.html` | Panel de administración: pagos, facturas por WhatsApp, alumnos agrupados por profesor, calendario de clases, liquidaciones de profesores y copia de seguridad. |
+| `web/index.html` | Web pública original de la escuela (un solo archivo): instrumentos con sonido, formulario de primera clase por WhatsApp. |
+| `web/v2.html` | Web pública versión 2, estilo limpio en violeta, con más interacciones. |
 
 ## Panel de administración
 
@@ -30,3 +32,9 @@ Instrumentos: canto, guitarra, piano, batería, violín, viola, jardín musical,
 - **Abierto como página normal** (por ejemplo, con GitHub Pages): los datos se guardan solo en ese navegador y el acceso de los profesores no funciona. Para pasar los datos de un sitio a otro, usa «Mis datos → Descargar copia / Restaurar copia».
 
 Este repositorio guarda el **código**, no los datos de los alumnos. Los datos nunca se suben aquí.
+
+## Administración en Floot (V2)
+
+Además del panel de `admin/`, existe una app de administración en Floot (PWA con base de datos propia) con alumnos por profesor, clases repetidas, facturas con IVA incluido y estados de clase. Su código vive en Floot, no en este repositorio.
+
+Reglas de cobro: falta en clase grupal, se cobra; falta en clase individual, no se cobra.
