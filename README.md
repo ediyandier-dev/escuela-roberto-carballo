@@ -8,8 +8,8 @@ Calle de los Olivos 9, Benidorm · +34 666 28 11 28
 | Carpeta | Qué es |
 |---|---|
 | `admin/index.html` | Panel de administración: pagos, facturas por WhatsApp, alumnos agrupados por profesor, calendario de clases, liquidaciones de profesores y copia de seguridad. |
-| `web/index.html` | Web pública original de la escuela (un solo archivo): instrumentos con sonido, formulario de primera clase por WhatsApp. |
-| `web/v2.html` | Web pública versión 2, estilo limpio en violeta, con más interacciones. |
+| `web-principal/index.html` | Web pública original de la escuela (un solo archivo): instrumentos con sonido, formulario de primera clase por WhatsApp. |
+| `web-v2/index.html` | Web pública versión 2, estilo limpio en violeta, con más interacciones. |
 
 ## Panel de administración
 
